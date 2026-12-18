@@ -48,8 +48,8 @@ Quality       Tests, fixtures, release checks, docs, regression-focused fixes
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#26830](https://github.com/pingdotgg/t3code/issues/26830) in [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
-2. 🗣 Commented on [#24549](https://github.com/pingdotgg/t3code/issues/24549#issuecomment-6389800522) in [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
+1. 🗣 Commented on [#68860](https://github.com/openai/codex/issues/68860#issuecomment-7823948687) in [openai/codex](https://github.com/openai/codex)
+2. 🎉 Merged PR [#1](https://github.com/ham-zax/X-automation/pull/1) in [ham-zax/X-automation](https://github.com/ham-zax/X-automation)
 <!--END_SECTION:activity-->
 
 ## GitHub Activity
